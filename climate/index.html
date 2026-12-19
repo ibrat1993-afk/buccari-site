@@ -320,6 +320,67 @@ footer{margin-top:72px; border-top:1px solid var(--rule); padding-block:48px 32p
 .fbot{margin-top:40px; padding-top:20px; border-top:1px solid var(--rule); color:var(--muted); font-size:13px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap}
 @media (max-width:860px){.fgrid{grid-template-columns:1fr 1fr}.fgrid > div:first-child{grid-column:1 / -1}}
 @media (max-height:500px) and (orientation:landscape){.big,.bento.rev .big{min-height:260px}.top{position:static}}
+
+/* ===== BC-05 page, direction C (scoped .b5-*) ===== */
+.b5-hero{position:relative; margin-top:8px; border-radius:var(--r); overflow:hidden; min-height:min(78vh,720px); display:flex; align-items:flex-end; background:#141312; color:#F2EEE8}
+.b5-hero>img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:60% 45%}
+.b5-hero::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(18,17,16,.15) 0%,rgba(18,17,16,0) 35%,rgba(18,17,16,.55) 68%,rgba(18,17,16,.92) 100%)}
+.b5-hero .txt{position:relative; z-index:1; width:100%; padding:clamp(24px,4vw,56px); display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:28px}
+.b5-hero .eyebrow{color:#E2BC8C}
+.b5-hero h1{font-weight:300; font-size:clamp(40px,7vw,88px); line-height:1; margin:10px 0 12px; letter-spacing:.5px}
+.b5-hero p{font-size:clamp(16px,1.6vw,20px); color:#D8D2C9; margin:0 0 22px}
+.b5-hero .cta{display:flex; justify-content:flex-start; gap:12px}
+.b5-hero .btn{border-color:#F2EEE8; color:#F2EEE8}
+.b5-hero .btn.solid{background:linear-gradient(90deg,#B98455,#E2BC8C); border-color:transparent; color:#1C1B19}
+.b5-stats{display:flex; gap:clamp(18px,3vw,40px)}
+.b5-stats b{display:block; font-weight:300; font-size:clamp(22px,2.4vw,30px)}
+.b5-stats span{font-size:12px; color:#A39E96; letter-spacing:1px; text-transform:uppercase}
+.b5-drinks .plate{border-radius:50%; overflow:hidden}
+.drinks.b5-drinks{grid-template-columns:repeat(5,minmax(0,1fr)); gap:32px 20px}
+.b5-drinks .drink .plate{max-width:170px}
+@media (max-width:520px){.drinks.b5-drinks{grid-template-columns:repeat(5,minmax(0,1fr)); gap:16px 6px} .b5-drinks .drink .name{font-size:9px; letter-spacing:0}}
+.b5-touch{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:0; background:var(--card); border:1px solid var(--rule); border-radius:var(--r); overflow:hidden; align-items:stretch}
+.b5-touch .tx{padding:clamp(24px,4vw,56px); display:flex; flex-direction:column; justify-content:center}
+.b5-touch .ph{position:relative; min-height:420px}
+.b5-touch .ph img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 35%}
+.b5-touch .ticks{counter-reset:b5; margin-top:24px}
+.b5-bento{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); grid-template-rows:repeat(2,minmax(260px,auto)); grid-auto-rows:auto; gap:16px}
+.b5-card{position:relative; border-radius:var(--r); overflow:hidden; background:var(--card); border:1px solid var(--rule); padding:24px; display:flex; flex-direction:column; justify-content:flex-end; gap:6px; min-width:0}
+.b5-card h3{font-weight:500; font-size:17px}
+.b5-card p{color:var(--muted); font-size:14px; line-height:1.5}
+.b5-card .num{font-weight:300; font-size:clamp(44px,5vw,64px); line-height:1; margin-bottom:auto; background:var(--crema); -webkit-background-clip:text; background-clip:text; color:transparent}
+.b5-card.photo{border:0; background:#141312; color:#F2EEE8}
+.b5-card.photo img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover}
+.b5-card.photo::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(18,17,16,0) 40%,rgba(18,17,16,.88) 100%)}
+.b5-card.photo h3,.b5-card.photo p{position:relative; z-index:1}
+.b5-card.photo p{color:#D8D2C9}
+.b5-card.c-hop{grid-column:1; grid-row:1 / span 2}
+.b5-card.c-hop img{object-position:58% 50%}
+.b5-card.c-milk{grid-column:2 / span 2}
+.b5-card.c-milk img{object-position:50% 68%}
+.b5-card.c-esp{grid-column:3 / span 2}
+.b5-card.c-esp img{object-position:50% 70%}
+.b5-card.c-wide{grid-column:1 / -1; flex-direction:row; align-items:center; justify-content:flex-start; gap:24px; padding:20px 24px}
+.b5-card.c-wide .num{margin:0}
+.b5-specs{display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:16px; align-items:stretch}
+.b5-specs .ph{position:relative; border-radius:var(--r); overflow:hidden; min-height:420px; background:#141312}
+.b5-specs .ph img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover}
+@media (max-width:900px){
+  .b5-touch,.b5-specs{grid-template-columns:1fr}
+  .b5-touch .ph{min-height:320px; order:-1}
+  .b5-bento{grid-template-columns:repeat(2,minmax(0,1fr)); grid-template-rows:none; grid-auto-rows:auto}
+  .b5-card{min-height:210px}
+  .b5-card.c-wide{grid-row:auto; min-height:0}
+  .b5-card.c-hop{grid-column:1 / -1; grid-row:auto; min-height:320px}
+  .b5-card.c-milk,.b5-card.c-esp{grid-column:1 / -1; min-height:300px}
+}
+@media (max-width:560px){
+  .b5-hero{min-height:560px}
+  .b5-hero>img{object-position:62% 30%}
+  .b5-hero::after{background:linear-gradient(180deg,rgba(18,17,16,0) 0%,rgba(18,17,16,.2) 30%,rgba(18,17,16,.85) 55%,rgba(18,17,16,.96) 100%)}
+  .b5-stats{width:100%; justify-content:space-between}
+  .b5-card.c-wide{flex-direction:column; align-items:flex-start}
+}
 </style>
 <script>
 /* Theme by the visitor's local time: light 07:00-18:59, dark otherwise. A manual switch lasts for the visit. */
@@ -328,7 +389,7 @@ footer{margin-top:72px; border-top:1px solid var(--rule); padding-block:48px 32p
   function auto(){var h=new Date().getHours(); return (h>=DAY_START && h<NIGHT_START)?'light':'dark';}
   function manual(){try{return sessionStorage.getItem('buccari-mode');}catch(e){return null;}}
   window.__setMode=function(m){document.documentElement.setAttribute('data-mode',m); if(window.__onMode) window.__onMode(m);};
-  window.__setMode(manual()||auto());
+  window.__setMode(/^\/bc-05\/?$/.test(location.pathname)?'dark':(manual()||auto()));
   setInterval(function(){ if(!manual()) window.__setMode(auto()); },5*60*1000);
 })();
 </script>
@@ -675,20 +736,21 @@ function manualBox(p,t,lang){
 }
 var PAGES = {
   bc05:function(p,t,lang){
-    var li=LI[lang]||1, h='';
-    h+='<header class="pv-hero"><img src="'+p.img+'" alt="'+esc(t.p_heroAlt)+'"><div class="eyebrow">'+esc(t.p_heroEyebrow)+'</div><h1>BUCCARI '+esc(p.name)+'</h1><p>'+esc(t.p_heroTitle)+'</p><div class="cta"><a class="btn solid" href="#manual" onclick="document.getElementById(\'manual\').scrollIntoView();return false;">'+esc(t.pvManualBtn)+'</a></div></header>';
-    h+='<section class="pv-sec"><div class="head"><div class="eyebrow">'+esc(p.name)+'</div><h2>'+esc(t.p_drinksTitle)+'</h2><p class="lead">'+esc(t.p_drinksLead)+'</p></div><div class="drinks">';
+    var li=LI[lang]||1, h='', I='img/bc05/';
+    h+='<header class="b5-hero"><img src="'+I+'hero.webp" alt="'+esc(t.p_heroAlt)+'" width="1376" height="768" fetchpriority="high"><div class="txt"><div><div class="eyebrow">'+esc(t.p_heroEyebrow)+'</div><h1><bdi dir="ltr">'+esc(p.name)+'</bdi></h1><p>'+esc(t.p_heroTitle)+'</p><div class="cta"><a class="btn solid" href="#manual" onclick="var m=document.getElementById(\'manual\'); if(m) m.scrollIntoView(); return false;">'+esc(t.pvManualBtn)+'</a></div></div>'+
+       '<div class="b5-stats" dir="ltr"><div><b>1350 W</b><span>'+esc(t.p_s2)+'</span></div><div><b>1.2 L</b><span>'+esc(t.p_s4)+'</span></div><div><b>250 g</b><span>'+esc(t.p_s5)+'</span></div></div></div></header>';
+    h+='<section class="pv-sec"><div class="b5-touch"><div class="tx"><div class="head" style="margin-bottom:0"><div class="eyebrow">'+esc(t.p_screenEyebrow)+'</div><h2>'+esc(t.p_screenTitle)+'</h2><p class="lead">'+esc(t.p_screenLead)+'</p></div><ul class="ticks"><li>'+esc(t.p_tick1)+'</li><li>'+esc(t.p_tick2)+'</li><li>'+esc(t.p_tick3)+'</li></ul></div><div class="ph"><img src="'+I+'touch.webp" alt="'+esc(t.p_screenAlt)+'" loading="lazy" width="896" height="1200"></div></div></section>';
+    h+='<section class="pv-sec"><div class="head"><div class="eyebrow">'+esc(p.name)+'</div><h2>'+esc(t.p_drinksTitle)+'</h2><p class="lead">'+esc(t.p_drinksLead)+'</p></div><div class="drinks b5-drinks">';
     DRINKS.forEach(function(d){ h+='<div class="drink">'+(d[0]==='water'?'<div class="plate water" aria-hidden="true"><span></span></div>':'<div class="plate"><img src="img/'+d[0]+'.jpg" alt="" loading="lazy" width="360" height="360"></div>')+'<div class="name">'+esc(d[li])+'</div></div>'; });
     h+='</div></section>';
-    h+='<section class="pv-sec"><div class="split"><img src="img/screen.webp" alt="'+esc(t.p_screenAlt)+'" loading="lazy"><div><div class="head" style="margin-bottom:0"><div class="eyebrow">'+esc(t.p_screenEyebrow)+'</div><h2>'+esc(t.p_screenTitle)+'</h2><p class="lead">'+esc(t.p_screenLead)+'</p></div><ul class="ticks"><li>'+esc(t.p_tick1)+'</li><li>'+esc(t.p_tick2)+'</li><li>'+esc(t.p_tick3)+'</li></ul></div></div></section>';
-    var FI={f1:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v2M12 18v2M4 12h2M18 12h2"/>',f2:'<path d="M8 2h8M9 2v3l-2 3v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V8l-2-3V2"/><path d="M7 12h10"/>',f3:'<path d="M6 3h12v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/><path d="M6 9c2 1 4-1 6 0s4 1 6 0"/>',f4:'<ellipse cx="12" cy="12" rx="6" ry="9" transform="rotate(30 12 12)"/><path d="M9 5c3 3 3 11 6 14"/>',f5:'<path d="M12 3v4M8 5l2 3M16 5l-2 3"/><path d="M5 12h14l-1.5 8h-11z"/>',f6:'<path d="M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"/><path d="M9 15h6"/>'};
-    h+='<section class="pv-sec"><div class="head"><div class="eyebrow">'+esc(t.p_featEyebrow)+'</div><h2>'+esc(t.p_featTitle)+'</h2></div><div class="features">';
-    ['f1','f2','f3','f4','f5','f6'].forEach(function(f){ h+='<div class="feature">'+svg(FI[f],28)+'<h3>'+esc(t['p_'+f+'t'])+'</h3><p>'+esc(t['p_'+f+'d'])+'</p></div>'; });
-    h+='</div></section>';
+    var card=function(cls,f,img,num){ return '<div class="b5-card '+cls+(img?' photo':'')+'">'+(img?'<img src="'+I+img+'" alt="" loading="lazy">':'')+(num?'<div class="num" dir="ltr">'+num+'</div>':'')+'<div><h3>'+esc(t['p_'+f+'t'])+'</h3><p>'+esc(t['p_'+f+'d'])+'</p></div></div>'; };
+    h+='<section class="pv-sec"><div class="head"><div class="eyebrow">'+esc(t.p_featEyebrow)+'</div><h2>'+esc(t.p_featTitle)+'</h2></div><div class="b5-bento">'+
+       card('c-hop','f4','hopper.webp')+card('c-milk','f2','milk.webp')+card('c-grind','f1','', '1–5')+
+       card('c-tank','f3','', '1.2 L')+card('c-esp','f5','rinse.webp')+card('c-wide','f6','', '5')+'</div></section>';
     var rows=[[t.p_s1,'BC-05'],[t.p_s2,'1350 W'],[t.p_s3,'220–240 V ~ 50/60 Hz'],[t.p_s4,'1.2 L'],[t.p_s8,'600 ml'],[t.p_s5,'250 g'],[t.p_s6,t.p_s6v],[t.p_s7,'425 × 181 × 377 mm'],[t.p_s9,'8.5 kg'],[t.p_s10,'10 kg']];
-    h+='<section class="pv-sec"><div class="head"><div class="eyebrow">'+esc(t.p_specEyebrow)+'</div><h2>'+esc(t.p_specTitle)+'</h2></div><table class="specs"><tbody>';
+    h+='<section class="pv-sec"><div class="head"><div class="eyebrow">'+esc(t.p_specEyebrow)+'</div><h2>'+esc(t.p_specTitle)+'</h2></div><div class="b5-specs"><table class="specs"><tbody>';
     rows.forEach(function(r){ h+='<tr><th scope="row">'+esc(r[0])+'</th><td dir="ltr"'+(lang==='ar'?' style="text-align:right"':'')+'>'+esc(r[1])+'</td></tr>'; });
-    h+='</tbody></table></section>';
+    h+='</tbody></table><div class="ph"><img src="'+I+'cup.webp" alt="" loading="lazy" width="1024" height="1024"></div></div></section>';
     return h;
   }
 };
@@ -879,6 +941,16 @@ function route(scroll){
     }
   }
 }
+
+/* BC-05 page: dark only */
+(function(){
+  var setM=window.__setMode;
+  function isB5(){ var pi=prodInfo(routeKey()); return !!(pi&&pi.p.page==='bc05'); }
+  function userMode(){ var m=null; try{m=sessionStorage.getItem('buccari-mode');}catch(e){} if(m) return m; var h=new Date().getHours(); return (h>=7&&h<19)?'light':'dark'; }
+  window.__setMode=function(m){ setM(isB5()?'dark':m); };
+  var r0=route;
+  route=function(sc){ r0(sc); var b=isB5(), mb=document.getElementById('modeBtn'); if(mb) mb.style.visibility=b?'hidden':''; setM(b?'dark':userMode()); };
+})();
 window.addEventListener('hashchange',function(){ route(true); });
 window.addEventListener('popstate',function(){ route(true); });
 /* In-site links change the address without reloading the page */
